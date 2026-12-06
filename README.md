@@ -1,3 +1,38 @@
+# DevOps Capstone Project
+
+[![Build Status](https://github.com/cktx76/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg?branch=main)](https://github.com/cktx76/devops-capstone-project/actions/workflows/ci-build.yaml)
+
+## Customer Accounts Microservice
+
+This project is developed as part of the IBM DevOps
+and Software Engineering Professional Certificate.
+
+## Project Objectives
+
+- Implement Agile planning using GitHub Projects.
+- Develop RESTful Customer Accounts APIs.
+- Implement Test Driven Development.
+- Automate CI using GitHub Actions.
+- Implement security headers and CORS policies.
+- Containerize the application using Docker.
+- Deploy the application to Kubernetes.
+- Automate deployment using Tekton pipelines.
+
+## Technologies
+
+- Python and Flask
+- PostgreSQL
+- GitHub Actions
+- Flake8 and Nose
+- Flask-Talisman
+- Docker
+- Kubernetes
+- Red Hat OpenShift
+- Tekton
+
+## Developer
+
+Felix Tan (cktx76)
 # DevOps Capstone Template
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
